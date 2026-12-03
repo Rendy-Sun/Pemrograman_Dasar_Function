@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pemrograman_Dasar_Function/Pemrograman_Dasar_Function.vcxproj" Id="a8ea5e51-9fb8-4303-9d6b-5284eb894199" />
+</Solution>
